@@ -1,0 +1,207 @@
+<header class="header">
+  <div class="container header-container">
+    
+    <!-- Logo -->
+    <div class="logo">
+      <img src="assets/logo/logo-removebg-preview.png" alt="Equal Water Logo">
+      <span>Equal Water</span>
+    </div>
+
+    <!-- Navigation -->
+    <nav class="nav mobile-nav">
+      <ul>
+        <li><a href="index.html" >Home</a></li>
+        <li><a href="about.html">About & Plant</a></li>
+        <li><a href="products.html">Products</a></li>
+        <li><a href="quality.html" class="active">Quality & Certifications</a></li>
+      </ul>
+    </nav>
+
+  </div>
+</header>
+
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <title>Equal Water</title>
+
+  <!-- CSS Link -->
+  <link rel="stylesheet" href="css/style.css">
+
+  <!-- Google Fonts -->
+  <link href="https://fonts.googleapis.com/css2?family=Poppins:wght@400;500;600&display=swap" rel="stylesheet">
+
+  <!-- Font Awesome for footer icons -->
+  <link rel="stylesheet" href="https://cdnjs.cloudflare.com/ajax/libs/font-awesome/6.4.2/css/all.min.css" integrity="sha512-..." crossorigin="anonymous" referrerpolicy="no-referrer" />
+</head>
+
+
+
+<!-- ================= PAGE HEADER ================= -->
+<section class="page-header">
+  <div class="container">
+    <h1>Quality & Certifications</h1>
+    <p>Our commitment to purity, safety, and regulatory excellence</p>
+  </div>
+</section>
+
+<!-- ================= CERTIFICATIONS SECTION ================= -->
+<section class="certifications-section">
+  <div class="container">
+
+    <!-- ISO 22000 -->
+    <div class="certificate">
+      <div class="certificate-content">
+        <h3>ISO 22000:2018 – Food Safety Management System</h3>
+        <p><strong>Issued By:</strong> SWIS Certification</p>
+        <p>
+          ISO 22000:2018 ensures that our packaged drinking water is safe for human consumption.
+          It confirms that food safety hazards are identified, controlled, and continuously
+          monitored throughout purification, bottling, storage, and distribution.
+        </p>
+      </div>
+      <div class="certificate-image">
+        <img src="assets/images/homePage_certificate.jpeg" alt="ISO 22000 Certificate" onclick="openModal(this.src)">
+        <span>Click to view</span>
+      </div>
+    </div>
+
+    <!-- ISO 9001 -->
+    <div class="certificate">
+      <div class="certificate-content">
+        <h3>ISO 9001:2015 – Quality Management System</h3>
+        <p><strong>Issued By:</strong> KSR Certification LLP</p>
+        <p>
+          ISO 9001:2015 certifies that Equal Water follows a structured quality management
+          system ensuring consistent product quality, efficient operations, and continuous
+          improvement across all business processes.
+        </p>
+      </div>
+      <div class="certificate-image">
+        <img src="assets/images/certificate_2.jpeg" alt="ISO 9001 Certificate" onclick="openModal(this.src)">
+        <span>Click to view</span>
+      </div>
+    </div>
+
+    <!-- GST -->
+    <div class="certificate">
+      <div class="certificate-content">
+        <h3>GST Registration Certificate (GST REG-06)</h3>
+        <p><strong>Issued By:</strong> Government of India</p>
+        <p>
+          GST registration legally authorizes Equal Water to sell packaged drinking water,
+          issue tax invoices, and supply products to distributors, retailers, and institutional
+          clients nationwide.
+        </p>
+      </div>
+      <div class="certificate-image">
+        <img src="assets/images/certificate_3.jpeg" alt="GST Certificate" onclick="openModal(this.src)">
+        <span>Click to view</span>
+      </div>
+    </div>
+
+    <!-- UDYAM -->
+    <div class="certificate">
+      <div class="certificate-content">
+        <h3>Udyam Registration (MSME)</h3>
+        <p><strong>Issued By:</strong> Ministry of MSME, Government of India</p>
+        <p>
+          Udyam Registration officially recognizes Equal Water as a Micro Enterprise,
+          enabling access to government schemes, financial support, and industrial recognition.
+        </p>
+      </div>
+      <div class="certificate-image">
+        <img src="assets/images/certificate_4.jpeg" alt="Udyam Certificate" onclick="openModal(this.src)">
+        <span>Click to view</span>
+      </div>
+    </div>
+
+    <!-- FSSAI -->
+    <div class="certificate">
+      <div class="certificate-content">
+        <h3>FSSAI State License (Form-C)</h3>
+        <p><strong>Issued By:</strong> Food Safety & Standards Authority of India</p>
+        <p>
+          The FSSAI license is mandatory for packaged drinking water plants and authorizes
+          Equal Water to manufacture, package, and sell drinking water while strictly
+          complying with hygiene, safety, and labeling standards.
+        </p>
+      </div>
+      <div class="certificate-image">
+        <img src="assets/images/certtificate_5.jpeg" alt="FSSAI Certificate" onclick="openModal(this.src)">
+        <span>Click to view</span>
+      </div>
+    </div>
+
+  </div>
+</section>
+
+<!-- ================= IMAGE MODAL ================= -->
+<div id="imageModal" class="modal">
+  <span class="close" onclick="closeModal()">&times;</span>
+  <img class="modal-content" id="modalImg">
+</div>
+
+<!-- ================= JS ================= -->
+<script>
+  function openModal(src) {
+    document.getElementById("imageModal").style.display = "block";
+    document.getElementById("modalImg").src = src;
+  }
+
+  function closeModal() {
+    document.getElementById("imageModal").style.display = "none";
+  }
+</script>
+
+
+
+
+<footer class="footer">
+  <div class="container footer-container">
+
+    <!-- Brand / Tagline -->
+    <div class="footer-brand">
+      <img src="assets/logo/logo-removebg-preview.png" alt="Equal Water Logo">
+      <span>Equal Water</span>
+      <p>Har par apni pyas bhujao</p>
+    </div>
+
+    <!-- Contact Info -->
+    <div class="footer-contact">
+      <h3>Contact Us</h3>
+      <ul>
+        <li><i class="fas fa-phone-alt"></i> Phone: 
+          <a href="tel:+918860392745">+91 88603 92745</a>, 
+          <a href="tel:+917217844303">+91 72178 44303</a>
+        </li>
+        <li><i class="fab fa-whatsapp"></i> WhatsApp: 
+          <a href="https://wa.me/918860392745" target="_blank">+91 88603 92745</a>, 
+          <a href="https://wa.me/917217844303" target="_blank">+91 72178 44303</a>
+        </li>
+        <li><i class="fas fa-envelope"></i> Email: 
+          <a href="mailto:equalwater7@gmail.com">equalwater7@gmail.com</a>
+        </li>
+        <li><i class="fas fa-map-marker-alt"></i> Address: PURANI AGB ROAD, PURANI AGB BANK SAWAIZPUR, HARDOI, 
+UTTAR PRADESH-241123, INDIA.</li>
+      </ul>
+    </div>
+
+    <!-- Quick Links -->
+    <div class="footer-links">
+      <h3>Quick Links</h3>
+      <ul>
+        <li><a href="index.html">Home</a></li>
+        <li><a href="about.html">About & Plant</a></li>
+        <li><a href="products.html">Products</a></li>
+        <li><a href="quality.html">Quality & Certifications</a></li>
+      </ul>
+    </div>
+
+  </div>
+
+  <!-- Bottom Footer -->
+  <div class="footer-bottom">
+    <p>&copy; 2026 Equal Water. All rights reserved.</p>
+  </div>
+</footer>
